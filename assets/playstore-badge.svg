@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="50" viewBox="0 0 168 50">
+  <rect width="168" height="50" rx="8" fill="#000"/>
+  <text x="58" y="16" font-family="-apple-system,sans-serif" font-size="9" fill="#fff" opacity="0.85">Google Play'de</text>
+  <text x="52" y="33" font-family="-apple-system,sans-serif" font-size="15" font-weight="700" fill="#fff">EDİNİN</text>
+  <!-- Play triangle -->
+  <polygon points="22,15 22,35 38,25" fill="#fff"/>
+</svg>
