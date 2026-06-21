@@ -3,19 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Neva — Berber & Kuaför Randevu</title>
-  <meta name="description" content="Çevrenizdeki berberleri bulun, anında randevu alın. WhatsApp bildirimi." />
+  <title>Neva — Berber & Kuaför Randevu | Bursa</title>
+  <meta name="description" content="Bursa'daki berberleri haritada bulun, 30 saniyede randevu alın. WhatsApp bildirimi, gerçek yorumlar. Ücretsiz." />
   <meta property="og:title" content="Neva — Berber & Kuaför Randevu" />
-  <meta property="og:description" content="Çevrenizdeki berberleri bulun, anında randevu alın." />
+  <meta property="og:description" content="Bursa'daki berberleri haritada bulun, 30 saniyede randevu alın." />
   <meta property="og:image" content="https://nevaapp.co/assets/og-image.png" />
   <meta property="og:url" content="https://nevaapp.co" />
   <link rel="icon" href="assets/favicon.png" type="image/png" />
   <link rel="stylesheet" href="style.css" />
-
-  <script>
-    // Play Store yayına alınınca bu URL'yi güncelle
-    var PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=co.nevaapp.neva';
-  </script>
 </head>
 <body>
 
@@ -24,11 +19,16 @@
     <div class="container header__inner">
       <a href="/" class="logo">
         <img src="assets/icon.png" alt="Neva" class="logo__img" />
-        <span class="logo__name">Neva</span>
+        <span class="logo__name">NEVA</span>
       </a>
-      <a href="#playstore" class="btn btn--primary btn--sm header__cta">
-        Ücretsiz İndir
-      </a>
+      <nav class="header__nav">
+        <a href="https://dashboard.nevaapp.co" class="btn btn--ghost btn--sm" target="_blank" rel="noopener">
+          Salon Paneli
+        </a>
+        <a href="#playstore" class="btn btn--primary btn--sm">
+          Ücretsiz İndir
+        </a>
+      </nav>
     </div>
   </header>
 
@@ -36,99 +36,145 @@
   <section class="hero">
     <div class="container hero__inner">
       <div class="hero__text">
+        <div class="hero__badge">
+          <span class="hero__badge-dot"></span>
+          Bursa · Android'de şimdi mevcut
+        </div>
         <h1 class="hero__title">
-          Çevrenizdeki berberleri bulun,<br />
-          <span class="highlight">anında randevu alın.</span>
+          Berberin haritada,<br />
+          <span class="highlight">randevun 30 saniyede.</span>
         </h1>
         <p class="hero__sub">
-          WhatsApp karmaşası yok. Telefon trafiği yok.<br />
-          30 saniyede randevu.
+          WhatsApp kaosuna son. Çevrenizdeki tüm berberleri haritada görün,
+          müsait saatleri kontrol edin, tek tuşla rezerve edin.
         </p>
         <div class="hero__actions">
-          <a id="playstore" href="https://play.google.com/store/apps/details?id=co.nevaapp.neva"
-             class="btn btn--primary btn--lg hero__cta" target="_blank" rel="noopener">
-            <img src="assets/playstore-badge.svg" alt="Google Play'den İndir" class="btn__badge" />
-          </a>
-          <div class="ios-soon">
-            <span class="ios-soon__label">iPhone için yakında</span>
-            <a href="#ios-notify" class="ios-soon__link">Bildirim al →</a>
+          <div class="hero__cta-row">
+            <a id="playstore" href="https://play.google.com/store/apps/details?id=co.nevaapp.neva"
+               class="btn btn--primary btn--lg" target="_blank" rel="noopener">
+              <img src="assets/playstore-badge.svg" alt="" class="btn__badge" />
+              Google Play'den İndir
+            </a>
+            <div class="ios-soon">
+              <span>🍎 iPhone yakında</span>
+              <a href="#ios-notify" class="ios-soon__link">Bildir →</a>
+            </div>
           </div>
+          <p class="hero__note">Android · Tamamen ücretsiz · Kayıt gerekmez</p>
         </div>
-        <p class="hero__note">Android · Tamamen ücretsiz</p>
       </div>
       <div class="hero__mockup">
-        <div class="phone-frame">
+        <div class="hero__mockup-secondary phone-frame phone-frame--sm">
+          <img
+            src="assets/screenshots/05-barber.png"
+            alt="Berber paneli"
+            class="phone-screen"
+            onerror="this.style.background='#2D2320'"
+          />
+        </div>
+        <div class="hero__mockup-main phone-frame">
           <img
             src="assets/screenshots/01-map.png"
             alt="Neva harita görünümü"
             class="phone-screen"
-            onerror="this.src='assets/og-image.png'; this.style.objectFit='cover';"
+            onerror="this.style.background='#F2EDE6'"
           />
         </div>
       </div>
     </div>
   </section>
 
+  <!-- ── TRUST BAR ─────────────────────────────────────────────── -->
+  <div class="trust-bar">
+    <div class="container trust-bar__inner">
+      <div class="trust-item">
+        <span class="trust-item__value">100+</span>
+        <span class="trust-item__label">Haritadaki salon</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-item__value">30 sn</span>
+        <span class="trust-item__label">Ortalama randevu süresi</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-item__value">%0</span>
+        <span class="trust-item__label">Komisyon</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-item__value">WhatsApp</span>
+        <span class="trust-item__label">Anlık bildirim</span>
+      </div>
+    </div>
+  </div>
+
   <!-- ── ÖZELLİKLER ─────────────────────────────────────────────── -->
   <section class="features">
     <div class="container">
+      <h2 class="section-title">Neden Neva?</h2>
+      <p class="section-sub">Telefon açmaya, mesaj atmaya, bekleyip cevap beklemeye son.</p>
       <div class="features__grid">
         <div class="feature-card">
-          <div class="feature-card__icon">🗺</div>
-          <h3 class="feature-card__title">Haritada keşfet</h3>
-          <p class="feature-card__desc">Konumuna yakın tüm berberleri harita üzerinde gör, fotoğrafları ve fiyatları karşılaştır.</p>
+          <span class="feature-card__icon">🗺</span>
+          <h3 class="feature-card__title">Haritada tümünü gör</h3>
+          <p class="feature-card__desc">Kayıtlı olsun olmasın çevrenizdeki tüm salonlar haritada. Fotoğraf, fiyat, çalışma saati — hepsi bir arada.</p>
         </div>
         <div class="feature-card">
-          <div class="feature-card__icon">📅</div>
-          <h3 class="feature-card__title">Anında randevu</h3>
-          <p class="feature-card__desc">Uygun gün ve saati seç, onayla. Berberin kabul ettiğinde sana bildirim gelir.</p>
+          <span class="feature-card__icon">📅</span>
+          <h3 class="feature-card__title">Anlık randevu</h3>
+          <p class="feature-card__desc">Uygun saati seç, onayla. Berber kabul ettiğinde WhatsApp'ına bildirim gelir. Telefon açmana gerek yok.</p>
         </div>
         <div class="feature-card">
-          <div class="feature-card__icon">💬</div>
+          <span class="feature-card__icon">💬</span>
           <h3 class="feature-card__title">WhatsApp bildirimi</h3>
-          <p class="feature-card__desc">Onay, red ve hatırlatma mesajları doğrudan WhatsApp'a gelir.</p>
+          <p class="feature-card__desc">Onay, hatırlatma ve değişiklik mesajları doğrudan WhatsApp'a gelir. Başka bir uygulama takip etmene gerek yok.</p>
         </div>
         <div class="feature-card">
-          <div class="feature-card__icon">⭐</div>
-          <h3 class="feature-card__title">Yorum & Puanlama</h3>
-          <p class="feature-card__desc">Gerçek müşteri yorumları ile salona güvenerek git. Tamamlanan randevular sonrası değerlendir.</p>
+          <span class="feature-card__icon">⭐</span>
+          <h3 class="feature-card__title">Gerçek yorumlar</h3>
+          <p class="feature-card__desc">Sadece gerçek randevu alanlar yorum yapabilir. Bot değil, gerçek müşteri görüşleri.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-card__icon">🔍</span>
+          <h3 class="feature-card__title">Filtrele & keşfet</h3>
+          <p class="feature-card__desc">Berber, kuaför veya güzellik salonu; en yakın veya en çok puanlanan. Saniyeler içinde bulursun.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-card__icon">🎟</span>
+          <h3 class="feature-card__title">Randevularını yönet</h3>
+          <p class="feature-card__desc">Aktif, geçmiş, bekleyen — tüm randevularını tek ekranda gör. İptal veya değişiklik talebini uygulama içinden yap.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ── EKRAN GÖRÜNTÜLERİ ──────────────────────────────────────── -->
-  <section class="screenshots">
+  <!-- ── NASIL ÇALIŞIR ──────────────────────────────────────────── -->
+  <section class="how">
     <div class="container">
       <h2 class="section-title">Nasıl çalışır?</h2>
-      <div class="screenshots__track">
-        <div class="screenshot-item">
-          <div class="phone-frame phone-frame--sm phone-frame--placeholder" style="--ph-bg:#E6F4FE">
+      <p class="section-sub">3 adım, 30 saniye.</p>
+      <div class="how__grid">
+        <div class="how__step">
+          <div class="how__step-num">1</div>
+          <div class="phone-frame phone-frame--sm">
             <img src="assets/screenshots/02-list.png" alt="Salon listesi"
-              class="phone-screen" onerror="this.style.display='none'" />
+              class="phone-screen" onerror="this.style.background='#F2EDE6'" />
           </div>
-          <p class="screenshot-item__label">Salonları listele</p>
+          <p class="how__step-label">Haritadan ya da listeden salon seç</p>
         </div>
-        <div class="screenshot-item">
-          <div class="phone-frame phone-frame--sm phone-frame--placeholder" style="--ph-bg:#E8F5E9">
-            <img src="assets/screenshots/03-profile.png" alt="Salon profili"
-              class="phone-screen" onerror="this.style.display='none'" />
-          </div>
-          <p class="screenshot-item__label">Profili incele</p>
-        </div>
-        <div class="screenshot-item">
-          <div class="phone-frame phone-frame--sm phone-frame--placeholder" style="--ph-bg:#FFF8E1">
+        <div class="how__step">
+          <div class="how__step-num">2</div>
+          <div class="phone-frame phone-frame--sm">
             <img src="assets/screenshots/04-booking.png" alt="Randevu al"
-              class="phone-screen" onerror="this.style.display='none'" />
+              class="phone-screen" onerror="this.style.background='#F2EDE6'" />
           </div>
-          <p class="screenshot-item__label">Randevu al</p>
+          <p class="how__step-label">Hizmet, gün ve saati seç</p>
         </div>
-        <div class="screenshot-item">
-          <div class="phone-frame phone-frame--sm phone-frame--placeholder" style="--ph-bg:#FCE4EC">
-            <img src="assets/screenshots/05-barber.png" alt="Berber paneli"
-              class="phone-screen" onerror="this.style.display='none'" />
+        <div class="how__step">
+          <div class="how__step-num">3</div>
+          <div class="phone-frame phone-frame--sm">
+            <img src="assets/screenshots/03-profile.png" alt="Onay"
+              class="phone-screen" onerror="this.style.background='#F2EDE6'" />
           </div>
-          <p class="screenshot-item__label">Berber onaylar</p>
+          <p class="how__step-label">Berber onaylar, WhatsApp'a bildirim gelir</p>
         </div>
       </div>
     </div>
@@ -138,29 +184,52 @@
   <section class="barber">
     <div class="container barber__inner">
       <div class="barber__text">
-        <span class="barber__badge">Berberler için</span>
+        <span class="barber__badge">Salon sahipleri için</span>
         <h2 class="barber__title">
-          Salonunuzu<br />
-          <span class="highlight">ücretsiz listeleyin.</span>
+          Salonunuz haritada,<br />
+          <span class="barber__highlight">randevular gelsin.</span>
         </h2>
         <p class="barber__sub">
-          WhatsApp kaosunu bitirin. Müşterileriniz sizi bulsun, randevuları tek ekrandan yönetin.
+          Müşteriniz sizi zaten arıyor — ama WhatsApp'ta. Neva ile randevuları
+          otomatikleştirin, doluluk oranınızı artırın. Kayıt ücretsiz, komisyon sıfır.
         </p>
         <ul class="barber__list">
-          <li>5 dakikada salon profili oluşturun</li>
-          <li>Hizmetlerinizi ve fiyatlarınızı listeleyin</li>
-          <li>Otomatik WhatsApp bildirimleri</li>
-          <li>Tamamen ücretsiz</li>
+          <li>
+            <span class="barber__check">✓</span>
+            3 dakikada salon profili oluşturun
+          </li>
+          <li>
+            <span class="barber__check">✓</span>
+            Hizmetlerinizi ve fiyatlarınızı listeleyin
+          </li>
+          <li>
+            <span class="barber__check">✓</span>
+            Gelen randevuları telefon veya bilgisayardan yönetin
+          </li>
+          <li>
+            <span class="barber__check">✓</span>
+            Müşterileriniz WhatsApp bildirimi alır, siz hatırlatmayla uğraşmazsınız
+          </li>
+          <li>
+            <span class="barber__check">✓</span>
+            Tamamen ücretsiz — komisyon yok, abonelik yok
+          </li>
         </ul>
-        <a href="https://play.google.com/store/apps/details?id=co.nevaapp.neva"
-           class="btn btn--secondary btn--lg barber__cta" target="_blank" rel="noopener">
-          Berber Olarak Kaydol
-        </a>
+        <div class="barber__cta-row">
+          <a href="https://play.google.com/store/apps/details?id=co.nevaapp.neva"
+             class="btn btn--lg barber__cta" target="_blank" rel="noopener">
+            Uygulamadan Kaydol
+          </a>
+          <a href="https://dashboard.nevaapp.co"
+             class="btn btn--md btn--ghost barber__cta-ghost" target="_blank" rel="noopener">
+            Salon Paneli →
+          </a>
+        </div>
       </div>
       <div class="barber__mockup">
-        <div class="phone-frame phone-frame--placeholder" style="--ph-bg:#1B2340">
+        <div class="phone-frame">
           <img src="assets/screenshots/05-barber.png" alt="Berber paneli"
-            class="phone-screen" onerror="this.style.display='none'" />
+            class="phone-screen" onerror="this.style.background='#2D2320'" />
         </div>
       </div>
     </div>
@@ -172,13 +241,12 @@
       <div class="ios-section__icon">🍎</div>
       <h2 class="ios-section__title">iPhone için yakında geliyor</h2>
       <p class="ios-section__sub">
-        iOS versiyonu hazırlandığında ilk siz öğrenin.
+        iOS versiyonu hazırlandığında size haber verelim. E-postanızı bırakın, ilk siz öğrenin.
       </p>
-      <form class="ios-section__form"
-            onsubmit="this.querySelector('button').textContent='✓ Kaydedildi!'; this.querySelector('button').disabled=true; window.open('mailto:info@nevaapp.co?subject=iOS bildirim&body='+encodeURIComponent(this.querySelector('input').value)); return false;">
+      <form class="ios-section__form" id="ios-form">
         <input type="email" placeholder="E-posta adresiniz" required
-               class="ios-section__input" />
-        <button type="submit" class="btn btn--primary btn--sm">Bildir</button>
+               class="ios-section__input" id="ios-email" />
+        <button type="submit" class="btn btn--primary btn--md" id="ios-submit">Bildir</button>
       </form>
     </div>
   </section>
@@ -188,15 +256,43 @@
     <div class="container footer__inner">
       <div class="footer__brand">
         <img src="assets/icon.png" alt="Neva" class="footer__logo" />
-        <span class="footer__name">Neva</span>
+        <span class="footer__name">NEVA</span>
       </div>
       <nav class="footer__links">
         <a href="/gizlilik" class="footer__link">Gizlilik Politikası</a>
+        <a href="https://dashboard.nevaapp.co" class="footer__link" target="_blank" rel="noopener">Salon Paneli</a>
         <a href="mailto:info@nevaapp.co" class="footer__link">İletişim</a>
       </nav>
       <p class="footer__copy">© 2026 Neva · Bursa, Türkiye</p>
     </div>
   </footer>
+
+  <script>
+    document.getElementById('ios-form').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      var email = document.getElementById('ios-email').value;
+      var btn = document.getElementById('ios-submit');
+      btn.textContent = '...';
+      btn.disabled = true;
+
+      // Supabase ios_waitlist tablosuna kaydet
+      try {
+        var res = await fetch('https://lseuuyjomkalddijicta.supabase.co/rest/v1/ios_waitlist', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'apikey': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxzZXV1eWpvbWthbGRkaWppY3RhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDM1MzEwMzYsImV4cCI6MjA1OTEwNzAzNn0.uYRHQwKzFMelaS4OTBHOuNv2yRm9JTi3pHJPriCE3x0',
+          },
+          body: JSON.stringify({ email: email })
+        });
+        btn.textContent = '✓ Kaydedildi';
+        btn.style.background = '#2d7056';
+      } catch(err) {
+        btn.textContent = 'Bildir';
+        btn.disabled = false;
+      }
+    });
+  </script>
 
 </body>
 </html>
