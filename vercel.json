@@ -1,4 +1,7 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/gizlilik", "destination": "https://legal.nevaapp.co/", "permanent": true }
+  ]
 }
