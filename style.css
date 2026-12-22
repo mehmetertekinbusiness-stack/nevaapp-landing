@@ -632,5 +632,8 @@ body {
   .how__grid { flex-direction: column; align-items: center; }
   .trust-bar__inner { gap: 24px; }
   .ios-section__form { flex-direction: column; }
-  .hero__cta-row { flex-direction: column; align-items: flex-start; }
+  .hero__cta-row { flex-direction: column; align-items: center; }
 }
+
+/* Tek sütunda metin ortalı; düğmeler de ortada dursun */
+@media (max-width: 900px) { .hero__cta-row { justify-content: center; } }

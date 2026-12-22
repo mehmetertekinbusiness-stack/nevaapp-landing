@@ -49,7 +49,6 @@
           <div class="hero__cta-row">
             <a id="playstore" href="https://play.google.com/store/apps/details?id=co.nevaapp.neva"
                class="btn btn--primary btn--lg" target="_blank" rel="noopener">
-              <img src="assets/playstore-badge.svg" alt="" class="btn__badge" />
               Google Play'den İndir
             </a>
             <div class="ios-soon">
@@ -63,15 +62,15 @@
       <div class="hero__mockup">
         <div class="hero__mockup-secondary phone-frame phone-frame--sm">
           <img
-            src="assets/screenshots/05-barber.png"
-            alt="Berber paneli"
+            src="assets/screenshots/05-salonum.jpg"
+            alt="Salon paneli"
             class="phone-screen"
             onerror="this.style.background='#2D2320'"
           />
         </div>
         <div class="hero__mockup-main phone-frame">
           <img
-            src="assets/screenshots/01-map.png"
+            src="assets/screenshots/01-harita.jpg"
             alt="Neva harita görünümü"
             class="phone-screen"
             onerror="this.style.background='#F2EDE6'"
@@ -152,7 +151,7 @@
         <div class="how__step">
           <div class="how__step-num">1</div>
           <div class="phone-frame phone-frame--sm">
-            <img src="assets/screenshots/02-list.png" alt="Salon listesi"
+            <img src="assets/screenshots/02-salon.jpg" alt="Salon sayfası"
               class="phone-screen" onerror="this.style.background='#F2EDE6'" />
           </div>
           <p class="how__step-label">Haritadan ya da listeden salon seç</p>
@@ -160,7 +159,7 @@
         <div class="how__step">
           <div class="how__step-num">2</div>
           <div class="phone-frame phone-frame--sm">
-            <img src="assets/screenshots/04-booking.png" alt="Randevu al"
+            <img src="assets/screenshots/03-saat.jpg" alt="Randevu al"
               class="phone-screen" onerror="this.style.background='#F2EDE6'" />
           </div>
           <p class="how__step-label">Hizmet, gün ve saati seç</p>
@@ -168,7 +167,7 @@
         <div class="how__step">
           <div class="how__step-num">3</div>
           <div class="phone-frame phone-frame--sm">
-            <img src="assets/screenshots/03-profile.png" alt="Onay"
+            <img src="assets/screenshots/04-randevular.jpg" alt="Onaylanan randevular"
               class="phone-screen" onerror="this.style.background='#F2EDE6'" />
           </div>
           <p class="how__step-label">Berber onaylar, bildirim gelir</p>
@@ -193,7 +192,7 @@
         <ul class="barber__list">
           <li>
             <span class="barber__check">✓</span>
-            3 dakikada salon profili oluşturun
+            Salon profilinizi telefondan oluşturun
           </li>
           <li>
             <span class="barber__check">✓</span>
@@ -221,7 +220,7 @@
       </div>
       <div class="barber__mockup">
         <div class="phone-frame">
-          <img src="assets/screenshots/05-barber.png" alt="Berber paneli"
+          <img src="assets/screenshots/05-salonum.jpg" alt="Salon paneli"
             class="phone-screen" onerror="this.style.background='#2D2320'" />
         </div>
       </div>
@@ -234,13 +233,10 @@
       <div class="ios-section__icon">🍎</div>
       <h2 class="ios-section__title">iPhone için yakında geliyor</h2>
       <p class="ios-section__sub">
-        iOS versiyonu hazırlandığında size haber verelim. E-postanızı bırakın, ilk siz öğrenin.
+        iOS versiyonu hazırlandığında size haber verelim. Bize yazın, çıktığında ilk siz öğrenin.
       </p>
-      <form class="ios-section__form" id="ios-form">
-        <input type="email" placeholder="E-posta adresiniz" required
-               class="ios-section__input" id="ios-email" />
-        <button type="submit" class="btn btn--primary btn--md" id="ios-submit">Bildir</button>
-      </form>
+      <a href="mailto:info@nevaapp.co?subject=iPhone%20s%C3%BCr%C3%BCm%C3%BC%20%C3%A7%C4%B1k%C4%B1nca%20haber%20verin"
+         class="btn btn--primary btn--md">E-posta gönder</a>
     </div>
   </section>
 
@@ -259,32 +255,6 @@
     </div>
   </footer>
 
-  <script>
-    document.getElementById('ios-form').addEventListener('submit', async function(e) {
-      e.preventDefault();
-      var email = document.getElementById('ios-email').value;
-      var btn = document.getElementById('ios-submit');
-      btn.textContent = '...';
-      btn.disabled = true;
-
-      // Supabase ios_waitlist tablosuna kaydet
-      try {
-        var res = await fetch('https://lseuuyjomkalddijicta.supabase.co/rest/v1/ios_waitlist', {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            'apikey': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxzZXV1eWpvbWthbGRkaWppY3RhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDM1MzEwMzYsImV4cCI6MjA1OTEwNzAzNn0.uYRHQwKzFMelaS4OTBHOuNv2yRm9JTi3pHJPriCE3x0',
-          },
-          body: JSON.stringify({ email: email })
-        });
-        btn.textContent = '✓ Kaydedildi';
-        btn.style.background = '#2d7056';
-      } catch(err) {
-        btn.textContent = 'Bildir';
-        btn.disabled = false;
-      }
-    });
-  </script>
 
 </body>
 </html>
