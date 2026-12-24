@@ -3,9 +3,26 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/gizlilik",
-      "destination": "https://legal.nevaapp.co/",
-      "permanent": false
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "nevaapp.co"
+        }
+      ],
+      "destination": "https://meruva.app/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.nevaapp.co"
+        }
+      ],
+      "destination": "https://meruva.app/:path*",
+      "permanent": true
     }
   ]
 }
