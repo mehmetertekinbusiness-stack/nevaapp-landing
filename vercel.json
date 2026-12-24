@@ -23,6 +23,21 @@
       ],
       "destination": "https://meruva.app/:path*",
       "permanent": true
+    },
+    {
+      "source": "/saha",
+      "destination": "https://dashboard.meruva.app/admin/site",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/s/:path*",
+      "destination": "https://dashboard.meruva.app/s/:path*"
+    },
+    {
+      "source": "/_next/:path*",
+      "destination": "https://dashboard.meruva.app/_next/:path*"
     }
   ]
 }
